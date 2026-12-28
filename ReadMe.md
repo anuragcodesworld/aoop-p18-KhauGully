@@ -226,10 +226,3 @@ Every mutable field is **immutable**, **confined**, or **guarded by X**:
 A pattern is only added when a second variant, a test seam or a real change axis exists. Adding one earlier is "pattern-itis".
 
 ---
-
-## 6. How to explain it in the viva (30 seconds)
-
-> The model at the bottom guarantees its own rules: money is exact, ids are typed, and the status machine rejects illegal moves.
-> Above it, anything that may change is behind an interface: assignment and pricing are strategies, storage is a port with a file adapter, and the simulator sees only a two-method port.
-> `OrderService` is a facade so the console stays thin, and `Main` is the only place that wires concrete classes together.
-> Because dependencies only point downward, each of us could build and test our own layer with fakes and merge without conflicts.
